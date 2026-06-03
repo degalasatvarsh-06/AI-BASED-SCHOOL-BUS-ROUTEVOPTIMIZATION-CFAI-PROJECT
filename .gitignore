@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+.codex_deps/
+database/*.db
+static/images/route_graph.*
